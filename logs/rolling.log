@@ -1,0 +1,15 @@
+2025-08-05 08:57:15 [main] INFO  api.test.User_Test - Generated user test data: null
+2025-08-05 08:57:15 [main] INFO  api.test.User_Test - ============User is created===========
+2025-08-05 08:57:15 [main] INFO  api.test.User_Test - ============Reading user inf===========
+2025-08-05 08:57:15 [main] INFO  api.test.User_Test - ============Updating user ===========
+2025-08-05 08:57:15 [main] INFO  api.test.User_Test - ============Deleting user===========
+2025-08-05 09:01:12 [main] INFO  api.test.User_Test - Generated user test data: null
+2025-08-05 09:01:12 [main] INFO  api.test.User_Test - ============User is created===========
+2025-08-05 09:01:16 [main] INFO  api.test.User_Test - ============Reading user inf===========
+2025-08-05 09:01:18 [main] INFO  api.test.User_Test - ============Updating user ===========
+2025-08-05 09:01:21 [main] INFO  api.test.User_Test - ============Deleting user===========
+2025-08-05 09:23:35 [main] INFO  api.test.User_Test - Generated user test data: null
+2025-08-05 09:23:36 [main] INFO  api.test.User_Test - ============User is created===========
+2025-08-05 09:23:39 [main] INFO  api.test.User_Test - ============Reading user inf===========
+2025-08-05 09:23:41 [main] INFO  api.test.User_Test - ============Updating user ===========
+2025-08-05 09:23:44 [main] INFO  api.test.User_Test - ============Deleting user===========
